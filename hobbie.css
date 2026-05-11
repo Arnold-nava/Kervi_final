@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --bg: #111827;
+  --card: rgba(255,255,255,0.05);
+  --text: #ffffff;
+  --muted: #cbd5e1;
+  --accent: #a855f7;
+  --accent2: #ec4899;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(168,85,247,0.18), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(236,72,153,0.18), transparent 30%),
+    #111827;
+  color: var(--text);
+}
+
+.hobbies-page {
+  min-height: 100vh;
+  padding: 120px 8% 60px;
+}
+
+.page-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.page-heading p {
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.page-heading h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin-bottom: 12px;
+}
+
+.page-heading span {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.hobby-card {
+  background: var(--card);
+  padding: 35px 28px;
+  border-radius: 22px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.hobby-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.hobby-icon {
+  font-size: 3rem;
+  margin-bottom: 18px;
+}
+
+.hobby-card h2 {
+  margin-bottom: 14px;
+  color: var(--accent2);
+}
+
+.hobby-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.back-home {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  border-radius: 40px;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(236,72,153,0.3);
+}
+
+@media (max-width: 1000px) {
+  .hobbies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .hobbies-page {
+    padding: 100px 5% 40px;
+  }
+
+  .hobbies-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

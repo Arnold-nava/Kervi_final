@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Kervi Santos | Skills</title>
+
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="skills.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo">
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html" class="active">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="skills-page">
+
+    <section class="page-heading">
+      <p>Things I Use & Enjoy</p>
+      <h1>My Skills</h1>
+
+      <span>
+        These are some tools, hobbies, and technologies that I enjoy using and learning.
+      </span>
+    </section>
+
+    <section class="skills-container">
+
+      <div class="skill-box">
+        <img src="images/illustrator.webp" alt="Illustrator">
+
+        <div class="skill-content">
+          <h2>Adobe Illustrator</h2>
+
+          <p>
+            I use Illustrator for creating vector arts, logos, and simple graphic designs.
+          </p>
+
+          <a href="https://adobe-illustrator.en.softmany.com/" target="_blank" class="skill-btn">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <img src="images/Adobe_Photoshop_CC_icon.svg.png" alt="Photoshop">
+
+        <div class="skill-content">
+          <h2>Adobe Photoshop</h2>
+
+          <p>
+            Photoshop helps me edit images and create creative visual layouts.
+          </p>
+
+          <a href="https://apps.microsoft.com/" target="_blank" class="skill-btn">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <img src="images/Val-Console-Launch-Hero-1080-__-GAME-STORES-80b474d3ff38615edd0a-1900x1080.jpg" alt="Valorant">
+
+        <div class="skill-content">
+          <h2>Valorant</h2>
+
+          <p>
+            Gaming helps me relax, enjoy my free time, and connect with friends.
+          </p>
+
+          <a href="https://playvalorant.com/" target="_blank" class="skill-btn">
+            Play Now
+          </a>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <img src="images/calligraphy-1024x577.png" alt="Calligraphy">
+
+        <div class="skill-content">
+          <h2>Calligraphy</h2>
+
+          <p>
+            I enjoy calligraphy because it improves my creativity and design imagination.
+          </p>
+
+          <a href="https://www.magnific.com/" target="_blank" class="skill-btn">
+            Explore
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="back-home">
+      <a href="index.html" class="btn">Back Home</a>
+    </div>
+
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>

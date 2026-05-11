@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --bg: #111827;
+  --card: rgba(255,255,255,0.05);
+  --text: #ffffff;
+  --muted: #cbd5e1;
+  --accent: #a855f7;
+  --accent2: #ec4899;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(168,85,247,0.18), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(236,72,153,0.18), transparent 30%),
+    #111827;
+  color: var(--text);
+}
+
+.learn-page {
+  min-height: 100vh;
+  padding: 120px 8% 60px;
+}
+
+.page-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.page-heading p {
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.page-heading h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  margin-bottom: 12px;
+}
+
+.page-heading span {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.social-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 22px;
+  padding: 24px;
+  backdrop-filter: blur(10px);
+}
+
+.social-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.social-content h2 {
+  margin-bottom: 10px;
+}
+
+.social-content p {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.card-btn,
+.btn {
+  display: inline-block;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-btn:hover,
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(236,72,153,0.3);
+}
+
+.back-home {
+  text-align: center;
+  margin-top: 45px;
+}
+
+@media (max-width: 700px) {
+  .learn-page {
+    padding: 100px 5% 40px;
+  }
+
+  .social-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-card img {
+    height: 220px;
+  }
+
+  .card-btn,
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

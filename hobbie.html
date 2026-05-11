@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kervi Santos | Hobbies</title>
+
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="hobbie.css" />
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo">
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html" class="active">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="hobbies-page">
+
+    <section class="page-heading">
+      <p>Things I Enjoy</p>
+      <h1>My Hobbies</h1>
+
+      <span>
+        These are some activities that help me learn, relax, and enjoy my free time.
+      </span>
+    </section>
+
+    <section class="hobbies-grid">
+
+      <article class="hobby-card">
+        <div class="hobby-icon">💻</div>
+
+        <h2>Coding</h2>
+
+        <p>
+          I enjoy building websites and learning new programming concepts,
+          especially frontend design and responsive layouts.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-icon">🎮</div>
+
+        <h2>Gaming</h2>
+
+        <p>
+          Playing games helps me relax and enjoy time with friends while also
+          improving teamwork and communication.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-icon">🏐</div>
+
+        <h2>Volleyball</h2>
+
+        <p>
+          I enjoy playing volleyball because it keeps me active and helps me
+          develop discipline and teamwork.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-icon">🎵</div>
+
+        <h2>Listening to Music</h2>
+
+        <p>
+          Music helps me focus, relax, and stay motivated while studying or coding.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-icon">🎨</div>
+
+        <h2>Designing</h2>
+
+        <p>
+          I like creating layouts, UI designs, and experimenting with colors and
+          modern website styles.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-icon">📚</div>
+
+        <h2>Learning New Things</h2>
+
+        <p>
+          I enjoy exploring new technologies and improving my skills through
+          practice and projects.
+        </p>
+      </article>
+
+    </section>
+
+    <div class="back-home">
+      <a href="index.html" class="btn">Back Home</a>
+    </div>
+
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>

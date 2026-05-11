@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kervi Santos | Resume</title>
+
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="resume.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="resume-page">
+    <div class="resume-container">
+      <aside class="sidebar">
+        <div class="profile-img-container">
+          <div class="hexagon">
+            <img src="images/akolangto.jpg" alt="Kervi Santos" />
+          </div>
+        </div>
+
+        <section class="contact-info">
+          <h3>Contact</h3>
+          <p>Email: kervi.santos@email.com</p>
+          <p>Phone: 09816721779</p>
+          <p>Location: Mabalacat City, PH</p>
+        </section>
+
+        <section class="skills">
+          <h3>Skills</h3>
+          <ul>
+            <li>Frontend Development</li>
+            <li>Python Programming</li>
+            <li>Java Logic</li>
+            <li>Graphic Design</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </section>
+      </aside>
+
+      <section class="main-content">
+        <div class="resume-header">
+          <h1>Kervi <span>Santos</span></h1>
+          <h2>Frontend Developer</h2>
+        </div>
+
+        <section class="summary">
+          <h3>Profile</h3>
+          <p>
+            A dedicated Associate in Computer Technology student with a strong interest
+            in creating responsive, clean, and user-friendly web pages.
+          </p>
+        </section>
+
+        <section class="experience">
+          <h3>Projects & Experience</h3>
+
+          <div class="item">
+            <h4>Assessment Project</h4>
+            <span class="date">2024 - Present</span>
+            <p>
+              Designed and developed simple web layouts while practicing HTML, CSS,
+              and basic JavaScript.
+            </p>
+          </div>
+
+          <div class="item">
+            <h4>Web Development Portfolio</h4>
+            <span class="date">Ongoing</span>
+            <p>
+              Creating a personal portfolio website with responsive pages for profile,
+              skills, resume, education, hobbies, and contact.
+            </p>
+          </div>
+        </section>
+
+        <section class="education">
+          <h3>Education</h3>
+
+          <div class="item">
+            <h4>Associate in Computer Technology</h4>
+            <p>Current Student</p>
+          </div>
+        </section>
+
+        <a href="index.html" class="btn">Back Home</a>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+</body>
+</html>

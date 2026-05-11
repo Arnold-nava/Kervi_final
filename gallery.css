@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --bg: #111827;
+  --card: rgba(255,255,255,0.05);
+  --text: #ffffff;
+  --muted: #cbd5e1;
+  --accent: #a855f7;
+  --accent2: #ec4899;
+}
+
+body {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(circle at top left, rgba(168,85,247,0.18), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(236,72,153,0.18), transparent 30%),
+    #111827;
+
+  color: var(--text);
+}
+
+/* PAGE */
+.gallery-page {
+  min-height: 100vh;
+  padding: 120px 8% 60px;
+}
+
+/* HEADER */
+.page-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.page-heading p {
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.page-heading h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  margin-bottom: 12px;
+}
+
+.page-heading span {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.photo-card {
+  background: var(--card);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.3s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* IMAGE */
+.photo-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+/* CONTENT */
+.photo-info {
+  padding: 20px;
+}
+
+.photo-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.photo-date {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* BUTTON */
+.back-home {
+  text-align: center;
+  margin-top: 45px;
+}
+
+.btn {
+  display: inline-block;
+
+  padding: 14px 28px;
+
+  border-radius: 40px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--accent),
+      var(--accent2)
+    );
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 25px rgba(236,72,153,0.3);
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .gallery-page {
+    padding: 100px 5% 40px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-card img {
+    height: 220px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

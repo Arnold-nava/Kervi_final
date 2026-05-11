@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Home</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="nav.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+          <span>Kervi</span>
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="home-content">
+      <p class="intro">Hello, It's Me</p>
+
+      <h1>Kervi Santos</h1>
+
+      <h3>And I'm a <span>Frontend Developer</span></h3>
+
+      <p class="description">
+        I am a first-year student who is continuously learning and improving my skills
+        in web design and development.
+      </p>
+
+      <div class="buttons">
+        <a href="resume.html" class="btn">View Resume</a>
+        <a href="contact.html" class="btn-outline">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <div class="img-box">
+        <img src="images/akolangto.jpg" alt="Profile Picture" />
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+</body>
+</html>

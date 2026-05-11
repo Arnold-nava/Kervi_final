@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kervi Santos | Learn More</title>
+
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="connect.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html" class="active">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="learn-page">
+    <section class="page-heading">
+      <p>Connect With Me</p>
+      <h1>My Social Links</h1>
+      <span>Here are some platforms where you can see more about me.</span>
+    </section>
+
+    <section class="social-list">
+      <div class="social-card">
+        <img src="images/fb.jpg" alt="Facebook" />
+
+        <div class="social-content">
+          <h2>Facebook</h2>
+          <p>
+            Facebook is one of the platforms I use for communication with friends,
+            relatives, and other people.
+          </p>
+
+          <a href="https://www.facebook.com/profile.php?id=61578742946823" target="_blank" class="card-btn">
+            Visit Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="social-card">
+        <img src="images/gcash.jpg" alt="GCash QR" />
+
+        <div class="social-content">
+          <h2>GCash QR</h2>
+          <p>
+            This is my GCash QR for easy online payment or support.
+          </p>
+
+          <button class="card-btn">Scan QR</button>
+        </div>
+      </div>
+
+      <div class="social-card">
+        <img src="images/ig.jpg" alt="Instagram" />
+
+        <div class="social-content">
+          <h2>Instagram</h2>
+          <p>
+            Instagram is where I share some personal moments and connect with people.
+          </p>
+
+          <a href="https://www.instagram.com/kervzssantos" target="_blank" class="card-btn">
+            Visit Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="social-card">
+        <img src="images/tiktok.jpg" alt="TikTok" />
+
+        <div class="social-content">
+          <h2>TikTok</h2>
+          <p>
+            TikTok is where I enjoy sharing videos, talents, and creative content.
+          </p>
+
+          <a href="https://www.tiktok.com/@itsme_kervz" target="_blank" class="card-btn">
+            Visit TikTok
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="back-home">
+      <a href="index.html" class="btn">Back Home</a>
+    </div>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+</body>
+</html>

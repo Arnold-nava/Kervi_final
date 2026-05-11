@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | About</title>
+
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="about.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/Gemini_Generated_Image_tb3s18tb3s18tb3s.png" alt="About Image" />
+      </div>
+
+      <div class="about-content">
+        <p class="small-title">About Me</p>
+
+        <h1>Hi, I'm <span>Kervi Santos</span></h1>
+
+        <p class="subtitle">
+          A first-year student who is continuously learning web design and development.
+        </p>
+
+        <p class="description">
+          I enjoy creating simple, clean, and responsive websites. My goal is to improve my
+          skills in HTML, CSS, and JavaScript while building projects that show my creativity,
+          personality, and progress as a future developer.
+        </p>
+
+        <div class="about-buttons">
+          <a href="skills.html" class="about-btn">View Skills</a>
+          <a href="index.html" class="back-btn">Back Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+</body>
+</html>

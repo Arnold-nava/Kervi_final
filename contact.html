@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kervi Santos | Contact</title>
+
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="Education.html">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <div class="contact-container">
+      <div class="image-section">
+        <img src="images/akolangto.jpg" alt="Kervi Santos" />
+      </div>
+
+      <div class="form-section">
+        <p class="small-title">Get In Touch</p>
+        <h1 class="title">Contact Me</h1>
+
+        <div class="content-frame">
+          <div class="contact-info">
+            <div class="info-box">
+              <h3>Full Name</h3>
+              <p>Santos Kervi Canlas</p>
+            </div>
+
+            <div class="info-box">
+              <h3>Email</h3>
+              <p>canlaskervi@gmail.com</p>
+            </div>
+
+            <div class="info-box">
+              <h3>Phone</h3>
+              <p>09816721779</p>
+            </div>
+
+            <div class="info-box">
+              <h3>Location</h3>
+              <p>Balaba Phase 1, Pampanga</p>
+            </div>
+
+            <div class="info-box">
+              <h3>Why Hire Me?</h3>
+              <p>I am a fast learner, hardworking, and willing to improve my skills.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html" class="btn">Back Home</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+</body>
+</html>

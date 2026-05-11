@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kervi Santos | Education</title>
+
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="educ.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo.png" alt="Logo" />
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="Education.html" class="active">Education</a>
+        <a href="achieve.html">Achievements</a>
+        <a href="hobbie.html">Hobbies</a>
+        <a href="gallery.html">Relatives</a>
+        <a href="connect.html">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="education-page">
+    <section class="page-heading">
+      <p>My School Story</p>
+      <h1>Educational Journey</h1>
+    </section>
+
+    <section class="education-list">
+      <div class="education-card">
+        <div class="education-image">
+          <img src="images/GRADE6.jpg" alt="Grade 6 Journey" />
+        </div>
+
+        <div class="education-content">
+          <h2>Grade 6 Journey</h2>
+          <h3>Elementary memories and personal growth</h3>
+          <p>
+            My elementary journey was not always easy. I felt lonely sometimes and did not
+            have many friends, but it became part of my story and helped me grow stronger.
+          </p>
+        </div>
+      </div>
+
+      <div class="education-card">
+        <div class="education-image">
+          <img src="images/GRADE10.jpg" alt="Grade 10 Journey" />
+        </div>
+
+        <div class="education-content">
+          <h2>Grade 10 Journey</h2>
+          <h3>An unexpected achievement</h3>
+          <p>
+            During Grade 10, I missed part of the first quarter because I had a fever.
+            Even though it was difficult, I worked hard to catch up and unexpectedly
+            became one of the honor students.
+          </p>
+        </div>
+      </div>
+
+      <div class="education-card">
+        <div class="education-image">
+          <img src="images/GRADE12.jpg" alt="Grade 12 Journey" />
+        </div>
+
+        <div class="education-content">
+          <h2>Grade 12 Journey</h2>
+          <h3>Learning not to pressure myself too much</h3>
+          <p>
+            In Grade 12, I pushed myself to become part of the honor list. I learned that
+            having goals is important, but forcing yourself too much can affect your focus
+            and well-being.
+          </p>
+        </div>
+      </div>
+
+      <div class="education-card">
+        <div class="education-image">
+          <img src="images/CLASS PIC.jpg" alt="Grade 12 Class Picture" />
+        </div>
+
+        <div class="education-content">
+          <h2>Grade 12 Class Picture</h2>
+          <h3>A memorable ending with classmates and teachers</h3>
+          <p>
+            This picture reminds me of the final moments with my classmates and teachers.
+            It was emotional because everyone knew that we would soon take different paths.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="back-button">
+      <a href="index.html" class="btn">Back Home</a>
+    </div>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+      navLinks.classList.toggle("active");
+    };
+  </script>
+</body>
+</html>
